@@ -19,9 +19,11 @@ app.use(logger);
 // Routes
 const authRoutes = require('./routes/authRoutes');
 const tourRouter = require('./routes/tourRoutes');
+const userRouter = require('./routes/userRoutes');
 
 app.use('/api/auth', authRoutes);
 app.use('/api', tourRouter);
+app.use('/api', userRouter);
 
 // Start application after database connection
 const PORT = process.env.PORT||3000;
